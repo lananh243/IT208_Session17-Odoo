@@ -1,0 +1,60 @@
+<odoo>
+  <data>
+    <!-- explicit list view definition -->
+<!--
+    <record model="ir.ui.view" id="university_course.list">
+      <field name="name">university_course list</field>
+      <field name="model">university_course.university_course</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="name"/>
+          <field name="value"/>
+          <field name="value2"/>
+        </tree>
+      </field>
+    </record>
+-->
+
+    <!-- actions opening views on models -->
+<!--
+    <record model="ir.actions.act_window" id="university_course.action_window">
+      <field name="name">university_course window</field>
+      <field name="res_model">university_course.university_course</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+-->
+
+    <!-- server action to the one above -->
+<!--
+    <record model="ir.actions.server" id="university_course.action_server">
+      <field name="name">university_course server</field>
+      <field name="model_id" ref="model_university_course_university_course"/>
+      <field name="state">code</field>
+      <field name="code">
+        action = {
+          "type": "ir.actions.act_window",
+          "view_mode": "tree,form",
+          "res_model": model._name,
+        }
+      </field>
+    </record>
+-->
+
+    <!-- Top menu item -->
+<!--
+    <menuitem name="university_course" id="university_course.menu_root"/>
+-->
+    <!-- menu categories -->
+<!--
+    <menuitem name="Menu 1" id="university_course.menu_1" parent="university_course.menu_root"/>
+    <menuitem name="Menu 2" id="university_course.menu_2" parent="university_course.menu_root"/>
+-->
+    <!-- actions -->
+<!--
+    <menuitem name="List" id="university_course.menu_1_list" parent="university_course.menu_1"
+              action="university_course.action_window"/>
+    <menuitem name="Server to list" id="university_course" parent="university_course.menu_2"
+              action="university_course.action_server"/>
+-->
+  </data>
+</odoo>

@@ -1,0 +1,16 @@
+<odoo>
+    <record id="employee_staff" model="company.employee">
+        <field name="name">Nguyễn Văn A</field>
+        <field name="position">staff</field>
+    </record>
+
+    <record id="employee_leader" model="company.employee">
+        <field name="name">Trần Văn B</field>
+        <field name="position">leader</field>
+    </record>
+
+    <record id="employee_manager" model="company.employee">
+        <field name="name">Lê Văn C</field>
+        <field name="position">manager</field>
+    </record>
+</odoo>
